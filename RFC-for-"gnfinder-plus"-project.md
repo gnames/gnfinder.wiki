@@ -1,24 +1,24 @@
 # Introduction
 
-`gnfinder` finds names in plain UTF-8 encoded texts. However a user often has to find names in PDF, MS Word, MS Excel files, HTML, images. Sometimes the document is taken from a local storage, and somtimes by URL. GloblNames has a [GNRD](https://gnrd.globalnames.org) service that is able to use such documents, however it would be very useful if we have a command line application or gRPC service that is able to have the same functionality.
+`gnfinder` finds names in plain UTF-8 encoded texts. However, a user often has to find names in PDF, MS Word, MS Excel files, HTML, images. Sometimes the document is taken from local storage, and sometimes by URL. GloblNames has a [GNRD](https://gnrd.globalnames.org) service that can use such documents, however, it would be handy if we have a command-line application or gRPC service that can have the same functionality.
 
-This document is a place to discuss ideas about creating `gnfinder+` command line and gRPC tool that is able to normalize local or remote documents or images into UTF-8 texts, send them to gnfinder and return back results. Such program would be then used in GNRD or by itself.
+This document is a place to discuss ideas about creating `gnfinder+` command line and gRPC tool that can normalize local or remote documents or images into UTF-8 texts, send them to gnfinder, and return results. Such a program would then be used in GNRD or by itself.
 
-It makes sense to keep gnfinder simple and use `gnfinder+` as a separate project. Such an approach would help to avoid functionality bload and keep name-finding and name-normalizing functonalities completely independent from each other.
+It makes sense to keep gnfinder simple and use `gnfinder+` as a separate project. Such an approach would help to avoid functionality bloat and keep name-finding and name-normalizing functionalities independent from each other.
 
 # Language
 
-It would be easier to use Go for such project, because it would mean that gnfinder can be used directly as a library and it would simplify implementation significantly. Go as a language also has a low overhead, small binary and memory footprint, it has robust and simple concurrency model. Go is well suited for command line applications.
+It would be easier to use Go for such a project because it would mean that gnfinder can be used directly as a library, and it would simplify implementation significantly. Go as a language also has a low overhead, small binary, and memory footprint; it has a robust and straightforward concurrency model. Go is well suited for command-line applications.
 
 # Tests
 
-It would be reasonable to reuse [tests from GNRD](https://github.com/GlobalNamesArchitecture/gnrd/tree/master/spec/files) and modify them as needed for the purpose of gnfinder+.
+It would be reasonable to reuse [tests from GNRD](https://github.com/GlobalNamesArchitecture/gnrd/tree/master/spec/files) and modify them as needed for gnfinder+.
 
 # Libraries
 
 ## PDF processing
 
-[PDFCPU](https://github.com/pdfcpu/pdfcpu) can be used as a library within Go projects. It seems to be quite powerful and actively developed. So it would be my first candidate for PDF processing needs. Not sure if the project is able to recognize multi-column PDF documents. Such functionality would help a lot for getting more names from scientific literature.
+[PDFCPU](https://github.com/pdfcpu/pdfcpu) can be used as a library within Go projects. It seems to be quite powerful and actively developed. So it would be my first candidate for PDF processing needs. Not sure if the project can recognize multi-column PDF documents. Such functionality would help a lot to get more names from the scientific literature.
 
 
 ## MS Word, MS Excel processing
@@ -28,11 +28,11 @@ It would be reasonable to reuse [tests from GNRD](https://github.com/GlobalNames
 
 ## Images, scanned PDF documents
 
-[GOSSERACT](https://github.com/otiai10/gosseract) uses C++ library binding to Go langugage. The library can use all the power of Tesseract for recognizing texts in images. It seems that the project gives ability to compile `gnfinder+` into a standalone file, however the portability is somewhat decreased, because the project would stop to be a pure Go project.
+[GOSSERACT](https://github.com/otiai10/gosseract) uses C++ tesseract library binding to Go language. The library can use all the power of Tesseract for recognizing texts in images. It seems that the project gives the ability to compile `gnfinder+` into a standalone file. However, the portability is somewhat decreased, because the project would stop to be a pure Go project.
 
 ## HTML texts
 
-Stripping tags from html can be done by external projects like [html-strip-tags-go](https://github.com/grokify/html-strip-tags-go) or by home-grown code. Similar task is [solved in gnparser](https://gitlab.com/gogna/gnparser/-/blob/master/preprocess/cleanup.go#L49)
+Stripping tags from HTML can be done by external projects like [html-strip-tags-go](https://github.com/grokify/html-strip-tags-go) or by home-grown code. Similar task is [solved in gnparser](https://gitlab.com/gogna/gnparser/-/blob/master/preprocess/cleanup.go#L49)
 
 ## Name-finding
 
@@ -47,12 +47,12 @@ Go standard library can provide this functionality. For [example](https://golang
 
 ## Command Line
 
-`gnparser+` would have flags to distinguish inputs. Would also be great to have an automatic detection of files. In the worst case detection can be done by file extensions. Output would closely correspond to the output of gnfinder.
+`gnparser+` would have flags to distinguish inputs. It would also be great to have automatic detection of files. In the worst-case, detection can be done by file extensions. The output would closely correspond to the output of gnfinder.
 
 ## gRPC service
 
-Would mirror functionality of command line application. It would take either binary files as parameters, or URLs that point to a document in a supported format.
+Would mirror the functionality of command-line application. It would take either binary files as parameters, or URLs that point to a document in a supported format.
 
 ## Web application
 
-It would be incorporated into GNRD substituting Ruby code for texts normalization.
+It would be incorporated into GNRD substituting Ruby code for text normalization.
