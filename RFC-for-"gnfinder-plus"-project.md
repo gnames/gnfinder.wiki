@@ -32,7 +32,7 @@ It would be reasonable to reuse [tests from GNRD](https://github.com/GlobalNames
 
 ## HTML texts
 
-Stripping tags from HTML can be done by external projects like [html-strip-tags-go](https://github.com/grokify/html-strip-tags-go) or by home-grown code. Similar task is [solved in gnparser](https://gitlab.com/gogna/gnparser/-/blob/master/preprocess/cleanup.go#L49)
+Stripping tags from HTML can be done by external projects like [html-strip-tags-go](https://github.com/grokify/html-strip-tags-go) or by home-grown code. Similar task is [solved in gnparser](https://gitlab.com/gogna/gnparser/-/blob/master/preprocess/cleanup.go#L49). It can be argued that UTF-8 encoded HTML texts should be supported by the "core" `gnfinder`, because `<i>` tags might be an additional clue for location of scientific names in texts.
 
 ## Name-finding
 
