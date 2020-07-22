@@ -8,7 +8,7 @@ It makes sense to keep gnfinder simple and use `gnfinder+` as a separate project
 
 # Language
 
-It would be easier to use Go for such project, because it would mean that gnfinder can be used directly as a library and it would simplify implementation significantly. Go as a language also is a low overhead, highly concurrent, language that suits well for command line applications of such sort.
+It would be easier to use Go for such project, because it would mean that gnfinder can be used directly as a library and it would simplify implementation significantly. Go as a language also has a low overhead, small binary and memory footprint, it has robust and simple concurrency model. Go is well suited for command line applications.
 
 # Tests
 
