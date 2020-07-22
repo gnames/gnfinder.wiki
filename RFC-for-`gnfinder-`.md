@@ -28,6 +28,29 @@ It would be reasonable to reuse [tests from GNRD](https://github.com/GlobalNames
 
 [GOSSERACT](https://github.com/otiai10/gosseract) uses C++ library binding to Go langugage. The library can use all the power of Tesseract for recognizing texts in images. It seems that the project gives ability to compile `gnfinder+` into a standalone file, however the portability is somewhat decreased, because the project would stop to be a pure Go project.
 
+## HTML texts
+
+Stripping tags from html can be done by external projects like [html-strip-tags-go](https://github.com/grokify/html-strip-tags-go) or by home-grown code. Similar task is [solved in gnparser](https://gitlab.com/gogna/gnparser/-/blob/master/preprocess/cleanup.go#L49)
+
 ## Name-finding
 
 [GNFINDER](https://github.com/gnames/gnfinder) can be used for name-finding in normalized UTF-8 texts.
+
+# Remote or local file access
+
+Go standard library can provide this functionality. For [example](https://golangcode.com/download-a-file-from-a-url/)
+
+
+# Project user interfaces
+
+## Command Line
+
+`gnparser+` would have flags to distinguish inputs. Would also be great to have an automatic detection of files. In the worst case detection can be done by file extensions. Output would closely correspond to the output of gnfinder.
+
+## gRPC service
+
+Would mirror functionality of command line application. It would take either binary files as parameters, or URLs that point to a document in a supported format.
+
+## Web application
+
+It would be incorporated into GNRD substituting Ruby code for texts normalization.
