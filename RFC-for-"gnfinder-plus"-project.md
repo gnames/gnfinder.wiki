@@ -4,7 +4,7 @@
 
 This document is a place to discuss ideas about creating `gnfinder+` command line and gRPC tool that can normalize local or remote documents or images into UTF-8 texts, send them to gnfinder, and return results. Such a program would then be used in GNRD or by itself.
 
-It makes sense to keep gnfinder simple and use `gnfinder+` as a separate project. Such an approach would help to avoid functionality bloat and keep name-finding and name-normalizing functionalities independent from each other.
+It makes sense to keep gnfinder simple and use `gnfinder+` as a separate project. Such an approach would help to avoid functionality bloat and keep name-finding and text-normalizing functionalities independent from each other.
 
 # Language
 
