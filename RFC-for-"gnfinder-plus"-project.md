@@ -28,7 +28,7 @@ A project [pdfcpu](https://github.com/pdfcpu/pdfcpu) can be used as a library wi
 
 ## MS Word, MS Excel processing
 
-[UNIOFFICE](https://github.com/unidoc/unioffice) seems to be a powerful and actively developed library that can be used in `gnfinder+` project to deal with MS Word and MS Excel texts.
+A project [unioffice](https://github.com/unidoc/unioffice) seems to be a powerful and actively developed library that can be used in `gnfinder+` project to deal with MS Word and MS Excel texts.
 
 
 ## Images, scanned PDF documents
