@@ -16,9 +16,14 @@ It would be reasonable to reuse [tests from GNRD](https://github.com/GlobalNames
 
 # Libraries
 
+## File type detection
+
+Having a functionality similar to `file` command on Linux and mac would be beneficial. 
+A project [filetype](https://github.com/h2non/filetype) is a pure Go implementation of the functionality.
+
 ## PDF processing
 
-[PDFCPU](https://github.com/pdfcpu/pdfcpu) can be used as a library within Go projects. It seems to be quite powerful and actively developed. So it would be my first candidate for PDF processing needs. Not sure if the project can recognize multi-column PDF documents. Such functionality would help a lot to get more names from the scientific literature.
+A project [pdfcpu](https://github.com/pdfcpu/pdfcpu) can be used as a library within Go projects. It seems to be quite powerful and actively developed. So it would be my first candidate for PDF processing needs. Not sure if the project can recognize multi-column PDF documents. Such functionality would help a lot to get more names from the scientific literature.
 
 
 ## MS Word, MS Excel processing
@@ -28,7 +33,7 @@ It would be reasonable to reuse [tests from GNRD](https://github.com/GlobalNames
 
 ## Images, scanned PDF documents
 
-[GOSSERACT](https://github.com/otiai10/gosseract) uses C++ tesseract library binding to Go language. The library can use all the power of Tesseract for recognizing texts in images. It seems that the project gives the ability to compile `gnfinder+` into a standalone file. However, the portability is somewhat decreased, because the project would stop to be a pure Go project.
+A project [gosseract](https://github.com/otiai10/gosseract) uses C++ tesseract library binding to Go language. The library can use all the power of Tesseract for recognizing texts in images. It seems that the project gives the ability to compile `gnfinder+` into a standalone file. However, the portability is somewhat decreased, because the project would stop to be a pure Go project.
 
 ## HTML texts
 
@@ -36,11 +41,11 @@ Stripping tags from HTML can be done by external projects like [html-strip-tags-
 
 ## Name-finding
 
-[GNFINDER](https://github.com/gnames/gnfinder) can be used for name-finding in normalized UTF-8 texts.
+[gnfinder](https://github.com/gnames/gnfinder) can be used for name-finding in normalized UTF-8 texts.
 
 # Remote or local file access
 
-Go standard library can provide this functionality. For [example](https://golangcode.com/download-a-file-from-a-url/)
+Go standard library can provide this functionality. Here is an [example](https://golangcode.com/download-a-file-from-a-url/) of an approach.
 
 
 # Project user interfaces
