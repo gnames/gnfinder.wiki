@@ -18,7 +18,7 @@ It would be reasonable to reuse [tests from GNRD](https://github.com/GlobalNames
 
 ## File type detection
 
-Having a functionality similar to `file` command on Linux and mac would be beneficial. 
+Having a functionality similar to `file` command on Linux and Mac would be beneficial. 
 A project [filetype](https://github.com/h2non/filetype) is a pure Go implementation of the functionality.
 
 ## PDF processing
