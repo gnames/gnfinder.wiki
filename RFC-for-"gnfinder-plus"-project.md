@@ -41,7 +41,7 @@ Stripping tags from HTML can be done by external projects like [html-strip-tags-
 
 ## Name-finding
 
-[gnfinder](https://github.com/gnames/gnfinder) can be used for name-finding in normalized UTF-8 texts.
+[gnfinder](https://github.com/gnames/gnfinder) can be used for name-finding in normalized UTF-8 texts. An example of using gnfinder can be found in [bhlindex](https://github.com/gnames/bhlindex/blob/8256ebae966e98f606706e1e6d47fda198e34d4d/models/items.go#L72) and [htindex](https://github.com/gnames/htindex/blob/94a636b4a819ca3411a9e64120e2dd453984613a/worker.go#L90) projects.
 
 # Remote or local file access
 
