@@ -23,8 +23,11 @@ A project [filetype](https://github.com/h2non/filetype) is a pure Go implementat
 
 ## PDF processing
 
-A project [pdfcpu](https://github.com/pdfcpu/pdfcpu) can be used as a library within Go projects. It seems to be quite powerful and actively developed. So it would be my first candidate for PDF processing needs. Not sure if the project can recognize multi-column PDF documents. Such functionality would help a lot to get more names from the scientific literature.
+A project [pdfcpu](https://github.com/pdfcpu/pdfcpu) can be used as a library within Go projects. It seems to be quite powerful and actively developed. So it would be my first candidate for PDF processing needs. 
 
+There is also [unipdf] project (AGPL license) that can also be used to convert PDF to plain text.
+
+Ability to recognize multi-column PDF documents would help a lot to get more names from the scientific literature.
 
 ## MS Word, MS Excel processing
 
