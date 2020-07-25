@@ -25,13 +25,13 @@ A project [filetype](https://github.com/h2non/filetype) is a pure Go implementat
 
 A project [pdfcpu](https://github.com/pdfcpu/pdfcpu) can be used as a library within Go projects. It seems to be quite powerful and actively developed. So it would be my first candidate for PDF processing needs. 
 
-There is also [unipdf] project (AGPL license) that can also be used to convert PDF to plain text.
+There is also [unipdf](https://github.com/unidoc/unpdf) project (AGPL license) that can also be used to convert PDF to plain text.
 
 Ability to recognize multi-column PDF documents would help a lot to get more names from the scientific literature.
 
 ## MS Word, MS Excel processing
 
-A project [unioffice](https://github.com/unidoc/unioffice) seems to be a powerful and actively developed library that can be used in `gnfinder+` project to deal with MS Word and MS Excel texts.
+A project [unioffice](https://github.com/unidoc/unioffice)(AGPL license) seems to be a powerful and actively developed library that can be used in `gnfinder+` project to deal with MS Word and MS Excel texts.
 
 
 ## Images, scanned PDF documents
