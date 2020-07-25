@@ -1,6 +1,6 @@
 # Introduction
 
-`gnfinder` finds names in plain UTF-8 encoded texts. However, a user often has to find names in PDF, MS Word, MS Excel files, HTML, images. Sometimes the document is taken from local storage, and sometimes by URL. GloblNames has a [GNRD](https://gnrd.globalnames.org) service that can use such documents, however, it would be handy if we have a command-line application or gRPC service that can have the same functionality.
+`gnfinder` finds names in plain UTF-8 encoded texts. However, a user often has to find names in PDF, MS Word, MS Excel files, HTML, images. Sometimes the document is taken from a local storage, and sometimes by URL. GloblNames has a [GNRD](https://gnrd.globalnames.org) service that can use such documents, however, it would be handy if we have a command-line application or gRPC service that can have the same functionality.
 
 This document is a place to discuss ideas about creating `gnfinder+` command line and gRPC tool that can normalize local or remote documents or images into UTF-8 texts, send them to gnfinder, and return results. Such a program would then be used in GNRD or by itself.
 
