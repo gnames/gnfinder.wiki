@@ -23,9 +23,9 @@ A project [filetype](https://github.com/h2non/filetype) is a pure Go implementat
 
 ## PDF processing
 
-A project [pdfcpu](https://github.com/pdfcpu/pdfcpu) can be used as a library within Go projects. It seems to be quite powerful and actively developed. So it would be my first candidate for PDF processing needs. 
+A project [unipdf](https://github.com/unidoc/unpdf) project (AGPL license) that can also be used to convert PDF to plain text.
 
-There is also [unipdf](https://github.com/unidoc/unpdf) project (AGPL license) that can also be used to convert PDF to plain text.
+There is also [docconv](https://github.com/sajari/docconv), a wrapper over the `pdf2text` app.
 
 Ability to recognize multi-column PDF documents would help a lot to get more names from the scientific literature.
 
@@ -64,3 +64,7 @@ Would mirror the functionality of command-line application. It would take either
 ## Web application
 
 It would be incorporated into GNRD substituting Ruby code for text normalization.
+
+## Development
+
+Harsh Zalavadiya (@harshzalavadiya) started a proof of concept project [gnfinder-plus](https://github.com/harshzalavadiya/gnfinder-plus). This project might evolve into a production-ready application.
